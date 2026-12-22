@@ -12,7 +12,7 @@ https://github.com/user-attachments/assets/95d34c43-df3e-4745-8561-c8b25f992454
 - [YouTube Demo](https://youtu.be/eEFophRp650) | [LinkedIn Post 1](https://lnkd.in/p/dK-YvRfN) | [LinkedIn Post 2](https://lnkd.in/p/dbSqXKxb)
 
 ### 2. Multilingual Edge Speech Pipeline (NVIDIA Jetson AGX Orin)
-- Real-time STT → LLM → TTS pipeline running locally on **Jetson AGX Orin** using **Whisper, Piper, Qwen, KazLLM, and GigaAM**.
+- Real-time STT → LLM → TTS pipeline running locally on **Jetson AGX Orin** using **Cilero VAD, Whisper, Piper, Qwen, KazLLM, and GigaAM**.
 - [Repository](https://github.com/Zombie1209/talking_g1)
 
 ### 3. "Sentry" Real-Time Weapon & Violence Detection 
